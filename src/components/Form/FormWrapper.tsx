@@ -136,7 +136,6 @@ function FormWrapper({
         }
 
         // We use InteractionManager to ensure the accessibility focus happens after the scroll animation completes
-        // eslint-disable-next-line @typescript-eslint/no-deprecated
         InteractionManager.runAfterInteractions(() => {
             // eslint-disable-next-line @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-call, @typescript-eslint/no-unsafe-member-access
             const nativeRef = (focusInput as any)?.getNativeRef?.() ?? focusInput;
@@ -208,7 +207,6 @@ function FormWrapper({
                 if (!shouldScrollToEnd) {
                     return;
                 }
-                // eslint-disable-next-line @typescript-eslint/no-deprecated
                 InteractionManager.runAfterInteractions(() => {
                     requestAnimationFrame(() => {
                         formRef.current?.scrollToEnd({animated: true});
